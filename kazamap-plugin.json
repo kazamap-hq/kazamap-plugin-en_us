@@ -1,0 +1,9 @@
+{
+    "id": "en_us",
+    "apiVersion": 1,
+    "version": "0.1.0",
+    "kind": "language",
+    "name": { "en_US": "English (United States)", "ja_JP": "英語（米国）" },
+    "license": "Apache-2.0",
+    "maintainers": [{ "name": "Tasuku Kazama", "github": "tasukaz" }]
+}

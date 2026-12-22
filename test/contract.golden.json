@@ -1,0 +1,59 @@
+{
+  "pack": "en_us",
+  "normalizers": {
+    "en_us.date_mdy": {
+      "values": [
+        {
+          "value": "12/01/2003",
+          "result": "2003-12-01",
+          "looksLike": true
+        },
+        {
+          "value": "3/5/2020",
+          "result": "2020-03-05",
+          "looksLike": true
+        },
+        {
+          "value": " 03/26/2020 ",
+          "result": "2020-03-26",
+          "looksLike": true
+        },
+        {
+          "value": "02/30/2020",
+          "result": "2020-02-30",
+          "looksLike": true
+        },
+        {
+          "value": "13/01/2020",
+          "result": "13/01/2020",
+          "looksLike": false
+        },
+        {
+          "value": "2020-03-05",
+          "result": "2020-03-05",
+          "looksLike": false
+        },
+        {
+          "value": "12/01/03",
+          "result": "12/01/03",
+          "looksLike": false
+        },
+        {
+          "value": "x",
+          "result": "x",
+          "looksLike": false
+        },
+        {
+          "value": " ",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "",
+          "result": null,
+          "looksLike": false
+        }
+      ]
+    }
+  }
+}
